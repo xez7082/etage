@@ -8,6 +8,10 @@
 
 *Anciennement « Étage Card ».*
 
+<img src="img/apercu.jpg" alt="Carte Étage, onglet Lumières ouvert" width="100%" />
+
+*Un onglet par type d’appareil, et un résumé en haut. Données de démonstration.*
+
 > Custom card HACS pour Home Assistant — Tableau de bord tout-en-un
 
 ![HACS](https://img.shields.io/badge/HACS-Custom-orange)
