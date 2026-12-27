@@ -815,7 +815,7 @@ customElements.define("etage-card-editor", EtageCardEditor);
 window.customCards = window.customCards || [];
 window.customCards.push({
   type:        "etage-card",
-  name:        "Étage Card",
+  name:        "Nexus Étage",
   description: "Carte multi-onglets pour l'étage",
   preview:     false,
 });
