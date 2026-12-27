@@ -10,7 +10,7 @@
 
 > Custom card HACS pour Home Assistant — Tableau de bord tout-en-un
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue) ![HACS](https://img.shields.io/badge/HACS-Custom-orange)
+![HACS](https://img.shields.io/badge/HACS-Custom-orange)
 
 ---
 
