@@ -2,6 +2,8 @@
 
 [![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
 
+> 💬 **Une question, une idée, un bug ?** Rejoignez le Discord Nexus : https://discord.gg/KV7V337FuM
+
 > Custom card HACS pour Home Assistant — Tableau de bord tout-en-un
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue) ![HACS](https://img.shields.io/badge/HACS-Custom-orange)
